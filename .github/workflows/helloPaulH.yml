@@ -1,20 +1,22 @@
-name: Flujo Hola Mundo Paul:
 
-on: [push]
+name: Flujo Hola Mundo Paul
+
+on:
+  push:
 
 jobs:
-  hello:
+  hola:
     runs-on: ubuntu-latest
+
     steps:
-      -name: Checkout source code
-       uses: actions/checkout@v4
-       
-      -name: Saludo
-       run: echo "hola mundo, te saluda Paul"
+      - name: Consultar código fuente
+        uses: actions/checkout@v4
 
-      -name: Mostrar detalles
-       run: |
-         hostname
-         whoami
-         uname 
+      - name: Saludo
+        run: echo "Hola mundo, te saluda Paul"
 
+      - name: Mostrar detalles
+        run: |
+          hostname
+          whoami
+          uname -a
